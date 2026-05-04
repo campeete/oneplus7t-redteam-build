@@ -1,0 +1,10 @@
+HD1907
+OnePlus7TTMO
+OnePlus
+12
+31
+OnePlus/OnePlus7TTMO/OnePlus7TTMO:12/SKQ1.220303.001/Q.202301140009:user/release-keys
+1
+green
+enforcing
+  level: 23
